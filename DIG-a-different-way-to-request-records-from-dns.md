@@ -1,0 +1,2 @@
+This is something i came across looking up how to pull ptr records im not sure how much it will come in handy but it seems like it can be used to troubleshoot more specific parts of DNS. there is a great page located in the link bellow describing it and its uses.
+https://www.a2hosting.com/kb/getting-started-guide/internet-and-networking/troubleshooting-dns-with-dig-and-nslookup
