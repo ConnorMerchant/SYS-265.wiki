@@ -12,6 +12,9 @@ once this is good then go into management and set the security to allow your com
 click it to accept snmp packets from the host that has snmp set up on it in this case nmon02-connor then restart the service
 
 This week i also looked into 
+
 NXdomain which is an error
+
 forcing a powershell
+
 looking into ports that are useful
