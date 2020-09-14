@@ -15,6 +15,6 @@ This week i also looked into
 
 NXdomain which is an error
 
-forcing a powershell
+forcing commands in powershell
 
 looking into ports that are useful
