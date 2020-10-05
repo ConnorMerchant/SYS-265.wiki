@@ -3,3 +3,4 @@ The second issue i had was with the wordpress. when i load up my word page it sa
 
 see docker lab for the command solution for the error
 
+docker-compose down -v this should solve it. 
