@@ -17,15 +17,24 @@ Step 2.
 cd into the directory you created
 
 Step 3. use vi to create and configure the setup file 
-vi docker-compose.yaml and use the link bellow for code
+command bellow to create and edit file
+vi docker-compose.yaml 
+and use the link bellow for code to fill the file
 [docker-compose.yaml](https://github.com/ConnorMerchant/SYS-265/blob/master/Gitea%20config%20file)
+use wq to save and exit when finished
 
 Step 4. Run gitea
-docker-compose up -d
+run the command bellow
+sudo docker-compose up -d
 
 Step 5. Webgui configuration
+using a browser 
 go to the web address of you docker in my case it is https://docker01-connor:3000/
 
 Step 6. Configure GiTea how ever you like it is up and running now
 
+Helpful resources
+
+https://docs.gitea.io/en-us/install-with-docker/
+https://www.youtube.com/watch?v=y9zDbMkuXdE
 
